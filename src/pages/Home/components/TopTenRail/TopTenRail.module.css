@@ -1,0 +1,96 @@
+.railWrap {
+  position: relative;
+}
+
+.track {
+  display: flex;
+  gap: 1.5rem;
+  overflow-x: auto;
+  scroll-snap-type: x proximity;
+  padding: 0.6rem 0.25rem 1.25rem;
+  scrollbar-width: none;
+}
+
+.track::-webkit-scrollbar {
+  display: none;
+}
+
+.slot {
+  position: relative;
+  flex: 0 0 245px;
+  display: flex;
+  align-items: flex-end;
+  padding-left: 3.1rem;
+  scroll-snap-align: start;
+}
+
+.rank {
+  position: absolute;
+  left: -0.15rem;
+  bottom: 2.3rem;
+  font-family: var(--font-display);
+  font-size: 6.4rem;
+  line-height: 0.78;
+  font-style: italic;
+  color: transparent;
+  -webkit-text-stroke: 1.5px var(--border-strong);
+  user-select: none;
+  pointer-events: none;
+  transition: -webkit-text-stroke-color var(--duration-base) ease;
+}
+
+.slot:hover .rank {
+  -webkit-text-stroke-color: var(--accent);
+}
+
+.cardBox {
+  width: 100%;
+  position: relative;
+  z-index: 1;
+}
+
+.navBtn {
+  position: absolute;
+  top: 40%;
+  transform: translateY(-50%);
+  z-index: 5;
+  width: 42px;
+  height: 42px;
+  border-radius: var(--radius-pill);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--bg-glass-strong);
+  backdrop-filter: blur(16px);
+  border: 1px solid var(--border-medium);
+  color: var(--text-primary);
+  box-shadow: var(--shadow-md);
+  transition: transform var(--duration-fast) ease;
+}
+
+.navBtn:hover {
+  transform: translateY(-50%) scale(1.08);
+}
+
+.prevBtn {
+  left: -0.8rem;
+}
+
+.nextBtn {
+  right: -0.8rem;
+}
+
+@media (max-width: 720px) {
+  .navBtn {
+    display: none;
+  }
+
+  .slot {
+    flex: 0 0 205px;
+    padding-left: 2.5rem;
+  }
+
+  .rank {
+    font-size: 5rem;
+  }
+}

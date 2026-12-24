@@ -1,0 +1,16 @@
+{
+  "name": "ExploreFlix",
+  "short_name": "ExploreFlix",
+  "description": "Editorial cinema, TV series, and anime discovery workspace",
+  "start_url": "/",
+  "display": "standalone",
+  "theme_color": "#09090b",
+  "background_color": "#09090b",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}

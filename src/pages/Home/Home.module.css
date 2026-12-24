@@ -1,0 +1,32 @@
+.page {
+  position: relative;
+  z-index: 1;
+}
+
+.section {
+  padding-top: clamp(3.2rem, 6vw, 5.2rem);
+}
+
+.notice {
+  margin-top: 1.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 0.8rem;
+  padding: 0.85rem 1.25rem;
+  border-radius: var(--radius-md);
+  background: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  font-size: 0.86rem;
+  color: var(--text-secondary);
+}
+
+.noticeBadge {
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  padding: 0.22rem 0.65rem;
+  border-radius: var(--radius-pill);
+  background: var(--status-free-soft);
+  color: var(--status-free);
+}

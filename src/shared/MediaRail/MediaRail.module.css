@@ -1,0 +1,57 @@
+.railWrap {
+  position: relative;
+}
+
+.track {
+  display: flex;
+  gap: 1.25rem;
+  overflow-x: auto;
+  scroll-snap-type: x proximity;
+  padding: 0.45rem 0.25rem 1rem;
+  scrollbar-width: none;
+}
+
+.track::-webkit-scrollbar {
+  display: none;
+}
+
+.slot {
+  flex: 0 0 198px;
+  scroll-snap-align: start;
+}
+
+.navBtn {
+  position: absolute;
+  top: 40%;
+  transform: translateY(-50%);
+  z-index: 5;
+  width: 40px;
+  height: 40px;
+  border-radius: var(--radius-pill);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--bg-glass-strong);
+  backdrop-filter: blur(16px);
+  border: 1px solid var(--border-medium);
+  color: var(--text-primary);
+  box-shadow: var(--shadow-md);
+}
+
+.prevBtn {
+  left: -0.75rem;
+}
+
+.nextBtn {
+  right: -0.75rem;
+}
+
+@media (max-width: 720px) {
+  .navBtn {
+    display: none;
+  }
+
+  .slot {
+    flex: 0 0 162px;
+  }
+}
